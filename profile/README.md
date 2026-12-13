@@ -6,6 +6,7 @@
 </p>
 
 <p align="center">
+  <a href="https://gangafon.com">gangafon.com</a> ·
   <a href="https://www.instagram.com/gangafonpagos/">@gangafonpagos</a> ·
   <a href="mailto:soporte@gangafon.com">soporte@gangafon.com</a>
 </p>
@@ -80,7 +81,8 @@ El desarrollo ocurre en repositorios privados: manejamos el dinero y los datos d
 sus clientes. Este perfil es el punto público de contacto.
 
 ¿Tienes un comercio, una tienda en línea o te interesa lo que hacemos?
-Escríbenos a **[soporte@gangafon.com](mailto:soporte@gangafon.com)** o síguenos en
+Visita **[gangafon.com](https://gangafon.com)**, escríbenos a
+**[soporte@gangafon.com](mailto:soporte@gangafon.com)** o síguenos en
 **[Instagram](https://www.instagram.com/gangafonpagos/)**.
 
 ---
